@@ -1,18 +1,18 @@
 import { useMemo } from 'react'
 
 export const TEAM_COLORS = [
-  '#ff5d8f',
-  '#6c63ff',
-  '#2ec4b6',
-  '#ffc857',
-  '#ff8c42',
-  '#3a86ff',
-  '#9b5de5',
-  '#06d6a0',
-  '#ef476f',
-  '#118ab2',
-  '#f4a261',
-  '#8ac926',
+  '#f5c33b',
+  '#2a2a2a',
+  '#e3ad2f',
+  '#3d3d3d',
+  '#ffe7a4',
+  '#1f1f1f',
+  '#f8ab37',
+  '#4a4a4a',
+  '#e8b94a',
+  '#333333',
+  '#f4c430',
+  '#262019',
 ]
 
 export function teamColor(index: number): string {
@@ -52,7 +52,7 @@ function textColor(hex: string): string {
   const g = (n >> 8) & 255
   const b = n & 255
   const lum = (0.299 * r + 0.587 * g + 0.114 * b) / 255
-  return lum > 0.62 ? '#1b1140' : '#ffffff'
+  return lum > 0.62 ? '#131210' : '#ffffff'
 }
 
 export default function Wheel({ teams, rotation, durationMs, highlightIndex, onSpinEnd }: WheelProps) {
@@ -85,12 +85,12 @@ export default function Wheel({ teams, rotation, durationMs, highlightIndex, onS
         <defs>
           <radialGradient id="hubGrad" cx="35%" cy="30%" r="80%">
             <stop offset="0%" stopColor="#ffffff" />
-            <stop offset="100%" stopColor="#d9d4ff" />
+            <stop offset="100%" stopColor="#ffe7a4" />
           </radialGradient>
           <linearGradient id="rimGrad" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stopColor="#ffe29a" />
-            <stop offset="50%" stopColor="#ffb703" />
-            <stop offset="100%" stopColor="#fb8500" />
+            <stop offset="0%" stopColor="#ffe7a4" />
+            <stop offset="50%" stopColor="#f5c33b" />
+            <stop offset="100%" stopColor="#c9971f" />
           </linearGradient>
           <filter id="wheelShadow" x="-20%" y="-20%" width="140%" height="140%">
             <feDropShadow dx="0" dy="8" stdDeviation="10" floodColor="#000" floodOpacity="0.35" />
@@ -99,7 +99,7 @@ export default function Wheel({ teams, rotation, durationMs, highlightIndex, onS
 
         {/* Outer rim */}
         <circle cx={C} cy={C} r={R + 14} fill="url(#rimGrad)" filter="url(#wheelShadow)" />
-        <circle cx={C} cy={C} r={R + 4} fill="#1b1140" />
+        <circle cx={C} cy={C} r={R + 4} fill="#131210" />
         {bulbs.map(([x, y], i) => (
           <circle
             key={i}
@@ -156,8 +156,8 @@ export default function Wheel({ teams, rotation, durationMs, highlightIndex, onS
         </g>
 
         {/* Center hub */}
-        <circle cx={C} cy={C} r={34} fill="#1b1140" />
-        <circle cx={C} cy={C} r={28} fill="url(#hubGrad)" stroke="#ffb703" strokeWidth={3} />
+        <circle cx={C} cy={C} r={34} fill="#131210" />
+        <circle cx={C} cy={C} r={28} fill="url(#hubGrad)" stroke="#f5c33b" strokeWidth={3} />
         <text x={C} y={C + 1} textAnchor="middle" dominantBaseline="central" fontSize={22}>
           🎯
         </text>
@@ -168,12 +168,12 @@ export default function Wheel({ teams, rotation, durationMs, highlightIndex, onS
         <svg viewBox="0 0 48 60">
           <path
             d="M4 4 H44 L24 56 Z"
-            fill="#ff3b3b"
-            stroke="#ffffff"
+            fill="#f5c33b"
+            stroke="#131210"
             strokeWidth={4}
             strokeLinejoin="round"
           />
-          <circle cx="24" cy="14" r="5" fill="#ffffff" />
+          <circle cx="24" cy="14" r="5" fill="#131210" />
         </svg>
       </div>
     </div>

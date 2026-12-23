@@ -7,7 +7,7 @@ export default function Confetti({ colors, count = 60 }: { colors: string[]; cou
         left: Math.random() * 100,
         delay: Math.random() * 0.6,
         duration: 2.2 + Math.random() * 1.8,
-        color: colors.length ? colors[i % colors.length] : '#ffc857',
+        color: colors.length ? colors[i % colors.length] : '#f5c33b',
         rotate: Math.random() * 360,
         size: 6 + Math.random() * 8,
         drift: (Math.random() - 0.5) * 120,
