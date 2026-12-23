@@ -1,18 +1,18 @@
 import { useMemo } from 'react'
 
 export const TEAM_COLORS = [
-  '#f5c33b',
-  '#2a2a2a',
-  '#e3ad2f',
-  '#3d3d3d',
-  '#ffe7a4',
-  '#1f1f1f',
-  '#f8ab37',
-  '#4a4a4a',
-  '#e8b94a',
-  '#333333',
-  '#f4c430',
-  '#262019',
+  '#ff5d8f',
+  '#6c63ff',
+  '#2ec4b6',
+  '#ffc857',
+  '#ff8c42',
+  '#3a86ff',
+  '#9b5de5',
+  '#06d6a0',
+  '#ef476f',
+  '#118ab2',
+  '#f4a261',
+  '#8ac926',
 ]
 
 export function teamColor(index: number): string {
